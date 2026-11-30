@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-11-29T04:15:14.834548+00:00",
+  "last_updated": "2026-11-30T04:49:03.285136+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
@@ -10,8 +10,8 @@
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
-    "trait": "background",
-    "value": "mountains",
+    "trait": "body_color",
+    "value": "brown",
     "count": 1
   },
   "most_common_trait": {
@@ -22,9 +22,8 @@
   "trait_distribution": {
     "body_color": {
       "beige": 3,
-      "brown": 2,
+      "gray": 6,
       "tan": 5,
-      "gray": 5,
       "purple": 4,
       "copper": 2,
       "golden": 2,
@@ -33,7 +32,8 @@
       "genesis_gold": 1,
       "green": 1,
       "silver": 1,
-      "crystal": 1
+      "crystal": 1,
+      "brown": 1
     },
     "face_expression": {
       "divine": 2,
@@ -50,12 +50,12 @@
       "enlightened": 2
     },
     "accessory": {
-      "headphones": 5,
+      "headphones": 6,
       "laser_eyes": 3,
       "crown": 2,
       "horns": 1,
       "jetpack": 3,
-      "monocle": 5,
+      "monocle": 4,
       "halo": 1,
       "sunglasses": 3,
       "bow": 1,
@@ -66,14 +66,14 @@
     },
     "pattern": {
       "spots": 5,
-      "swirls": 6,
+      "swirls": 5,
       "gradient": 3,
       "solid": 4,
       "diamonds": 3,
       "cosmic_dust": 1,
       "flames": 1,
       "quantum": 1,
-      "hearts": 1,
+      "hearts": 2,
       "stripes": 3,
       "stars": 2,
       "void": 1
