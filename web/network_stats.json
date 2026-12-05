@@ -1,12 +1,12 @@
 {
-  "last_updated": "2026-12-04T11:51:25.329515+00:00",
+  "last_updated": "2026-12-05T04:56:25.934122+00:00",
   "total_monkeys": 31,
   "active_today": 0,
   "generations": {
     "1": 13,
     "2": 18
   },
-  "avg_rarity": 26.94,
+  "avg_rarity": 26.99,
   "max_rarity": 58.33,
   "min_rarity": 10.0,
   "rarest_trait": {
@@ -22,10 +22,10 @@
   "trait_distribution": {
     "body_color": {
       "beige": 3,
-      "tan": 6,
+      "copper": 3,
+      "tan": 5,
       "gray": 5,
       "purple": 4,
-      "copper": 2,
       "golden": 2,
       "bronze": 3,
       "prismatic": 1,
