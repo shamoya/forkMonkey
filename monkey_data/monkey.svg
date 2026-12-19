@@ -51,15 +51,15 @@
 </defs>
 <rect width="400" height="400" fill="url(#rift-gradient)"/>
 <circle cx="200" cy="200" r="180" fill="url(#multiverse-gradient)" opacity="0.15"/>
-<ellipse cx="115" cy="140" rx="45" ry="50" fill="#D2B48C" filter="url(#shadow)"/>
+<ellipse cx="115" cy="140" rx="45" ry="50" fill="#8B4513" filter="url(#shadow)"/>
 <ellipse cx="115" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
 <ellipse cx="115" cy="145" rx="18" ry="22" fill="#FF9999"/>
-<ellipse cx="285" cy="140" rx="45" ry="50" fill="#D2B48C" filter="url(#shadow)"/>
+<ellipse cx="285" cy="140" rx="45" ry="50" fill="#8B4513" filter="url(#shadow)"/>
 <ellipse cx="285" cy="140" rx="30" ry="35" fill="#FFB6C1"/>
 <ellipse cx="285" cy="145" rx="18" ry="22" fill="#FF9999"/>
-<ellipse cx="200" cy="200" rx="110" ry="115" fill="#D2B48C" filter="url(#shadow)"/>
-<ellipse cx="180" cy="140" rx="50" ry="30" fill="#E8D4B8" opacity="0.3"/>
-<g clip-path="url(#head-clip)"><text x="130" y="130" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="265" y="205" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="260" y="140" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="255" y="215" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="250" y="150" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="245" y="225" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="240" y="160" font-size="16" fill="#FF69B4" opacity="0.4">♥</text></g>
+<ellipse cx="200" cy="200" rx="110" ry="115" fill="#8B4513" filter="url(#shadow)"/>
+<ellipse cx="180" cy="140" rx="50" ry="30" fill="#A0522D" opacity="0.3"/>
+<g clip-path="url(#head-clip)"><text x="130" y="130" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="196" y="232" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="262" y="194" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="188" y="156" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="254" y="258" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="180" y="220" font-size="16" fill="#FF69B4" opacity="0.4">♥</text><text x="246" y="182" font-size="16" fill="#FF69B4" opacity="0.4">♥</text></g>
 <ellipse cx="200" cy="235" rx="70" ry="60" fill="#FFDAB9"/>
 <ellipse cx="200" cy="250" rx="55" ry="40" fill="#DEB887" opacity="0.3"/>
 <ellipse cx="162" cy="185" rx="22" ry="24" fill="#000" opacity="0.08"/>
