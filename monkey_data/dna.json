@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "830f5b996ed5414c",
-  "mutation_count": 225,
+  "dna_hash": "9af63cdbc4189395",
+  "mutation_count": 226,
   "birth_timestamp": 84469,
   "traits": {
     "body_color": {
@@ -16,9 +16,9 @@
       "gene_sequence": "fa2b44cd"
     },
     "accessory": {
-      "value": "monocle",
+      "value": "crown",
       "rarity": "uncommon",
-      "gene_sequence": "4b7e2599"
+      "gene_sequence": "fa89ebac"
     },
     "pattern": {
       "value": "hearts",

@@ -85,7 +85,7 @@ Your monkey is born! Check the README or visit `https://YOUR-USERNAME.github.io/
 <!-- MONKEY_STATS_START -->
 | Generation | Age | Mutations | Rarity Score |
 |:----------:|:---:|:---------:|:------------:|
-| 1 | 399 days | 225 | 58.3/100 |
+| 1 | 400 days | 226 | 58.3/100 |
 <!-- MONKEY_STATS_END -->
 
 ---
